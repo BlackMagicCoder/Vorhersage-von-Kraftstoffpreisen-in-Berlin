@@ -1,0 +1,6 @@
+.venv/
+data/
+lokal/
+.ipynb_checkpoints/
+__pycache__/
+.idea/
