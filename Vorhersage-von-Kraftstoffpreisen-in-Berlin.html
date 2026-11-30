@@ -7816,7 +7816,7 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Offene-Punkte-bis-zur-Zwischenabgabe-(14.12.2026)">Offene Punkte bis zur Zwischenabgabe (14.12.2026)<a class="anchor-link" href="#Offene-Punkte-bis-zur-Zwischenabgabe-(14.12.2026)">¶</a></h2><p>Diese Zelle ist nur unsere Arbeitsliste und wird vor der Abgabe gelöscht.</p>
 <ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Testdaten strukturell prüfen (Abschnitt 1.9): gleiche Spalten, gleiche Tankstellen, Zeitraum, fehlende Werte. Nur Struktur, keine Statistik. Die Testdatei muss dafür noch nach <code>data/</code> gelegt werden.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Abschnitt 3.2 gegenlesen: Die Testdaten enthalten andere Tankstellen im selben Zeitraum (1.9). Die Validierung hält deshalb jetzt ganze Tankstellen zurück statt späterer Wochen. Passt das für uns?</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Externe Merkmale (Abschnitt 2): entscheiden, welche der drei Ideen wir in Teil 2 wirklich verwenden wollen, und kurz begründen.</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Diesel in Abschnitt 2 gegenprüfen: Die Merkmale werden bisher nur für E10 gebaut und kontrolliert.</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Alle Erkenntnis-Texte gegenlesen und in eigenen Worten anpassen.</li>
@@ -7843,7 +7843,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
@@ -7926,7 +7926,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">uebersicht</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
@@ -8074,7 +8074,7 @@ a.anchor-link {
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[13]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[2]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8151,7 +8151,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">raster</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">date_range</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="n">freq</span><span class="o">=</span><span class="s2">"h"</span><span class="p">)</span>
@@ -8182,7 +8182,13 @@ a.anchor-link {
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Vorhandene Tankstellen-Stunden: 87.9%; Tankstellen mit Daten zu jeder Stunde: 98
 Zeilen ohne Preis: 1.82%; E10 und Diesel fehlen immer gemeinsam: True
-Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
 </pre>
 </div>
 </div>
@@ -8196,7 +8202,13 @@ Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Erkenntnis:</strong> Nur 87,9 % aller Tankstellen-Stunden sind vorhanden, weil es Zeilen fast nur während der Öffnungszeiten gibt. Verzögerungen bilden wir deshalb über die Zeit auf einem Stundenraster, nicht über die Zeilenzahl. 1,82 % der Zeilen haben keinen Preis, und zwar immer für beide Kraftstoffe und immer am Anfang eines Tages. Für Merkmale nehmen wir dann den letzten bekannten Preis, als Zielwert verwenden wir diese Zeilen nicht.</p>
-<h3 id="1.3-Gibt-es-falsche-Werte?-Tankstellen-mit-dauerhaft-konstantem-Preis">1.3 Gibt es falsche Werte? Tankstellen mit dauerhaft konstantem Preis<a class="anchor-link" href="#1.3-Gibt-es-falsche-Werte?-Tankstellen-mit-dauerhaft-konstantem-Preis">¶</a></h3><p>Normale Tankstellen ändern ihren Preis mehrmals am Tag. Wir markieren eine Zeitreihe (Tankstelle × Kraftstoff) als auffällig, wenn mehr als 5 % ihrer Werte in Blöcken von mindestens 168 Werten (also mindestens 7 Tagen) ohne Preisänderung liegen.</p>
+<h3 id="1.3-Gibt-es-falsche-Werte?-Tankstellen,-die-den-Markt-nicht-mitgehen">1.3 Gibt es falsche Werte? Tankstellen, die den Markt nicht mitgehen<a class="anchor-link" href="#1.3-Gibt-es-falsche-Werte?-Tankstellen,-die-den-Markt-nicht-mitgehen">¶</a></h3><p>Dass ein Preis lange gleich bleibt, ist allein noch kein Fehler: Seit dem 01.04.2026 ändern viele Tankstellen ihren Preis nur einmal am Tag (1.5), und nachts gibt es kaum Zeilen. Auffällig ist ein Preis, der gleich bleibt, <strong>während sich der Berliner Markt deutlich bewegt</strong>. Wir gehen so vor:</p>
+<ol>
+<li><strong>Marktpreis:</strong> Median aller Tankstellen je Stunde, über 24 Stunden gemittelt. So zählt der normale Tagesverlauf nicht als Marktbewegung.</li>
+<li>Für jeden <strong>Block ohne Preisänderung</strong> einer Zeitreihe (Tankstelle × Kraftstoff) bestimmen wir, wie weit sich dieser Marktpreis in den Stunden des Blocks bewegt hat (Spannweite, höchster minus niedrigster Wert).</li>
+<li>Ein Block ist <strong>auffällig</strong>, wenn sich der Markt darin um mehr als <code>MARKT_SCHWELLE</code> = 3 ct/l bewegt hat. Eine Zeitreihe ist auffällig, wenn mehr als <code>ANTEIL_SCHWELLE</code> = 5 % ihrer Werte in auffälligen Blöcken liegen.</li>
+</ol>
+<p>Ob die beiden Schwellen das Ergebnis bestimmen, prüfen wir mit einem Histogramm und einer Tabelle, wie viele Zeitreihen bei anderen Schwellen auffällig wären.</p>
 </div>
 </div>
 </div>
@@ -8205,29 +8217,61 @@ Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">anteil_konstant</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">min_laenge</span><span class="o">=</span><span class="mi">168</span><span class="p">):</span>
-    <span class="c1"># Anteil der Werte, die in einem Block mit unverändertem Preis von mindestens min_laenge Zeilen liegen</span>
-    <span class="n">v</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">ffill</span><span class="p">()</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
-    <span class="n">neu</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="kc">True</span><span class="p">,</span> <span class="n">v</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">!=</span> <span class="n">v</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]]</span>
-    <span class="n">laengen</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">bincount</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">cumsum</span><span class="p">(</span><span class="n">neu</span><span class="p">))[</span><span class="mi">1</span><span class="p">:]</span>
-    <span class="k">return</span> <span class="n">laengen</span><span class="p">[</span><span class="n">laengen</span> <span class="o">&gt;=</span> <span class="n">min_laenge</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">MARKT_SCHWELLE</span> <span class="o">=</span> <span class="mf">3.0</span>    <span class="c1"># ct/l: so weit muss sich der Markt bewegen, damit ein unveränderter Preis auffällt</span>
+<span class="n">ANTEIL_SCHWELLE</span> <span class="o">=</span> <span class="mf">0.05</span>  <span class="c1"># Anteil der Werte in auffälligen Blöcken, ab dem eine Zeitreihe auffällig ist</span>
 
+<span class="n">gitter</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">date_range</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="n">freq</span><span class="o">=</span><span class="s2">"h"</span><span class="p">)</span>
+<span class="n">pos_im_gitter</span> <span class="o">=</span> <span class="n">gitter</span><span class="o">.</span><span class="n">get_indexer</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">])</span>
+<span class="n">id_code</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">codes</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<span class="n">neue_id</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="kc">True</span><span class="p">,</span> <span class="n">id_code</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">!=</span> <span class="n">id_code</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">markt_spannweite</span><span class="p">(</span><span class="n">k</span><span class="p">):</span>
+    <span class="c1"># Für jede Zeile: Spannweite des geglätteten Marktpreises (ct/l) im Block ohne Preisänderung, zu dem sie gehört</span>
+    <span class="n">markt</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"ts_utc"</span><span class="p">)[</span><span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span><span class="o">.</span><span class="n">median</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">gitter</span><span class="p">)</span><span class="o">.</span><span class="n">ffill</span><span class="p">()</span>
+             <span class="o">.</span><span class="n">rolling</span><span class="p">(</span><span class="mi">24</span><span class="p">,</span> <span class="n">center</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">min_periods</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">/</span> <span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+    <span class="n">preis</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"id"</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[</span><span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span><span class="o">.</span><span class="n">ffill</span><span class="p">()</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+    <span class="n">block</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cumsum</span><span class="p">(</span><span class="n">neue_id</span> <span class="o">|</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="kc">True</span><span class="p">,</span> <span class="n">preis</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">!=</span> <span class="n">preis</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]])</span>
+    <span class="n">im_block</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">markt</span><span class="p">[</span><span class="n">pos_im_gitter</span><span class="p">])</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">block</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">im_block</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="s2">"max"</span><span class="p">)</span> <span class="o">-</span> <span class="n">im_block</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="s2">"min"</span><span class="p">))</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">anteil_auffaellig</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">markt_schwelle</span><span class="p">):</span>
+    <span class="c1"># Anteil der Werte je Tankstelle, die in einem Block liegen, in dem sich der Markt um mehr als markt_schwelle bewegt hat</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">SPANNWEITE</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">markt_schwelle</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"id"</span><span class="p">],</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+
+
+<span class="n">SPANNWEITE</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">markt_spannweite</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">}</span>
+<span class="n">ANTEIL</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">anteil_auffaellig</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">MARKT_SCHWELLE</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">}</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="mf">3.5</span><span class="p">),</span> <span class="n">sharey</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span> <span class="n">KRAFTSTOFFE</span><span class="p">):</span>
+    <span class="n">a</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">ANTEIL</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">41</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="n">FARBE</span><span class="p">[</span><span class="n">k</span><span class="p">])</span>
+    <span class="n">a</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="n">ANTEIL_SCHWELLE</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">ls</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Schwelle </span><span class="si">{</span><span class="n">ANTEIL_SCHWELLE</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">a</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">LABEL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">}</span><span class="s2">: Werte in auffälligen Blöcken je Tankstelle"</span><span class="p">,</span> <span class="n">xlabel</span><span class="o">=</span><span class="s2">"Anteil"</span><span class="p">,</span> <span class="n">yscale</span><span class="o">=</span><span class="s2">"log"</span><span class="p">)</span>
+    <span class="n">a</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Tankstellen"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 
 <span class="n">nach_id</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"id"</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">AUFFAELLIG</span> <span class="o">=</span> <span class="p">{}</span>
 <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
-    <span class="n">anteil</span> <span class="o">=</span> <span class="n">nach_id</span><span class="p">[</span><span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">anteil_konstant</span><span class="p">)</span>
-    <span class="n">AUFFAELLIG</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">anteil</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="n">anteil</span> <span class="o">&gt;</span> <span class="mf">0.05</span><span class="p">])</span>
-    <span class="n">einziger</span> <span class="o">=</span> <span class="p">(</span><span class="n">nach_id</span><span class="p">[</span><span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()[</span><span class="n">anteil</span> <span class="o">&gt;</span> <span class="mf">0.05</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+    <span class="n">AUFFAELLIG</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">ANTEIL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="n">ANTEIL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">ANTEIL_SCHWELLE</span><span class="p">])</span>
+    <span class="n">einziger</span> <span class="o">=</span> <span class="p">(</span><span class="n">nach_id</span><span class="p">[</span><span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()[</span><span class="n">ANTEIL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">ANTEIL_SCHWELLE</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">LABEL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">AUFFAELLIG</span><span class="p">[</span><span class="n">k</span><span class="p">])</span><span class="si">}</span><span class="s2"> auffällige Zeitreihen, davon </span><span class="si">{</span><span class="n">einziger</span><span class="si">}</span><span class="s2"> mit nur einem Preis im ganzen Zeitraum"</span><span class="p">)</span>
 
 <span class="n">sauber</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
 <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
     <span class="n">sauber</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">sauber</span><span class="p">[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">AUFFAELLIG</span><span class="p">[</span><span class="n">k</span><span class="p">]),</span> <span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
     <span class="n">sauber</span><span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">_ct"</span><span class="p">]</span> <span class="o">=</span> <span class="n">sauber</span><span class="p">[</span><span class="n">PREIS</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span> <span class="o">/</span> <span class="mi">10</span>        <span class="c1"># Preis in Cent je Liter</span>
+
+<span class="c1"># Empfindlichkeit: Anzahl auffälliger Zeitreihen bei anderen Schwellen</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="sa">f</span><span class="s2">"Markt &gt; </span><span class="si">{</span><span class="n">m</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2"> ct"</span><span class="p">:</span> <span class="p">{</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">LABEL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">}</span><span class="s2">, Anteil &gt; </span><span class="si">{</span><span class="n">s</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">:</span> <span class="nb">int</span><span class="p">((</span><span class="n">anteil_auffaellig</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">m</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+                                    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="p">[</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mf">0.20</span><span class="p">]}</span>
+              <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">8</span><span class="p">]})</span><span class="o">.</span><span class="n">rename_axis</span><span class="p">(</span><span class="s2">"auffällige Zeitreihen"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8239,10 +8283,104 @@ Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img alt="No description has been provided for this image" class="" src="data:image/png;base64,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atOmDeUAAADgQcRpAAAgrRKFoezZs8eUL18+losEAAAAAAAAPOvHK0+P+D2+jAzTYFhk4097LlH4yCOPBP1b1P141qxZtgsykm/x4sXmuuuuM2+88YZp1qxZsjcHAAAAfyJOAwAAXhVRovCbb74J+reULl3aNGjQwDzzzDOx2zpEbdeuXWbGjBn2HgAAAN5BnAYAANIiUTht2jR7361bN/PJJ5/Ea5sAAAAAAAAAJFiJaN708ccfm+XLl/v///XXX83AgQPNO++8E8ttAwAAAAAAAODlyUyysrLMsmXLzHPPPWf27dtnZz4uU6aMWb9+vVmzZo259957Y7+lAAAAAAAAALzVonD48OHmjjvusH9PmjTJznS8aNEi8/nnn5tXX3011tuIKGi8yLffftveAwAAwDuI0wAAQFq1KFy1apWpXbu2P1F4ySWXmBIlSpg2bdqY1atXx3obEYVq1aqZXr16se8AAAA8hjgNAACkVYvCRo0amQ8//NBs3brVvPfee+acc86xj6s78jHHHGMSae3ateaRRx6xt8CZmIuzDRs22C7iugcAAIB3EKcBAIC0ShQqKXf99dfb2lB1ndAYhTJixAhz0003mWSYMWMGicKAVp+33367vQcAAIB3EKcBAIC0ShReccUVNsCZOXOmTc6p27F07drV3HLLLbHexgKpC7QSl+eff35C1wsAAAAAAACY4p4o/OSTT8yRRx5pxyQsVer/hzlUF+QnnngiomUp2XjDDTeYjh07mjlz5oRc3+WXX27OPfdcM2DAALNr165oNhsAAAAAAABALBOF1157rZk8efIhj6tl33PPPRf2ch566CHbAlFjHk6fPt1s27btkNeMGjXK9OjRw3To0MHcfPPN5t///re56KKLjM/ni2bTAQAAAAAAAMQqUfjKK6+Ybt26mVmzZvkfe/jhh83zzz8f0TiBd999t21RqMRjMLm5ueb+++83ffv2NX369LGtCjWJypQpU8yXX34ZzaYXG5UqVbItMHUPAAAA7yBOAwAAXvX//YYj0LNnT7N582ZzwQUXmKlTp5oxY8aYF154wXz99dembdu2YS+natWqBT4/f/58s27dOnPJJZf4H2vatKlp0aKFXdeFF15o9u7dawYPHmwnM9m5c6dt1XjnnXfaiVaC2bdvn705tm/fbu/z8vLsLZ60/AxlZzMif1+kNPu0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4403HvL7KTMz03fyySfHbTtxKOUXwkkUqqecWn+q0t1NDV769u3rSyTGKIwBjW+nMWzatm3rf6xkyZKmTZs2IcdDi+Y9iB3t43r16pmaNWv6Hzv55JP9z4VL40M0btyYokkAlYv7eHHKTGPh7NixI+T7brnlFnP++efbGxJn+fLlZvv27YeUWbt27UIeY86YaRdffLH9W2McrVu3LkFbDJXLEUccYRo0aODfGbom6doUqszat29vunXrZm6++Wbz+eefm3Hjxpk77rjD/P3vfzctWrRgp6bQuVTH2u+//27S9TM3a9bMVKxY8ZBrvsbmitV7EP/v6U8//RT22KmrV6+243IRp8VftL9rdM654YYbzNtvv53vWEP8qVx0vdd1P9zfQt9++60pV66cOfvss238reORsUCTf15csmRJyDFB77rrLjt+8aOPPmrL78UXXzQffviheeSRRxK01YjE0qVL7ZiEgeV80kknJTxHVCqha0tTmzdvtvfuE63zf6igO5r3IHa0/wP3ffny5e3NKZvCvPHGG+brr782//nPfyiaJJWZ87+eq1Sp0iHvef311+2kDEo+IbEKOscpoAlGP+jU0v3HH380/fr1M7Vr17av7dKlixkzZoypXLlyQra9uAp2jGVkZJhq1aqFPC+WKFHC3Hbbbeamm24y//znP+0kNHqsd+/eCdpqxPpcetRRRxW7zxyr9yB2Qu1/TbygysEqVaoU+H6di6677jrTtGlTc/nll1M0cRbN7xolfK+++mp7DTnllFMoIw8cY4qlS5cuHfIcp8kzatSoYctNjSX0u0mTNDz55JPm1ltvTdCWF1+hzouKnTXBSYUKFQ55jyq8dC589tlnzSeffGInCbzwwgvNaaedlsAtRyzOpStXrjSJRIvCGNAJ1Zl10E01LGXKlInZexA72v+B+14nWdWGhrP/x48fb1vQvPDCC+aMM86gaJJUZk4tZrAy27Bhg23ZpABUiUJnJj3VuOnvrVu3Um5xLq9oz4uTJ0+2rRM0m55TY/3AAw9QXkk4xgorM5XRBRdcYH8kqMyU2L3nnnvMWWedZZYtW0aZpcG5tLh+5uK4n7ykKPtfCSj9MNYsrmrlXLZs2bhuK6K75r/88sv2OtGpUycbl+mmBK9m+vzvf//Lbk3CMab9r1tB50UlBpWAVys1XffVQu3222+nR5xHz4uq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"/>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>E10: 17 auffällige Zeitreihen, davon 15 mit nur einem Preis im ganzen Zeitraum
-Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitraum
 </pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitraum
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[4]:</div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Markt &gt; 2 ct</th>
+<th>Markt &gt; 3 ct</th>
+<th>Markt &gt; 5 ct</th>
+<th>Markt &gt; 8 ct</th>
+</tr>
+<tr>
+<th>auffällige Zeitreihen</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>E10, Anteil &gt; 1%</th>
+<td>179</td>
+<td>50</td>
+<td>17</td>
+<td>17</td>
+</tr>
+<tr>
+<th>E10, Anteil &gt; 5%</th>
+<td>17</td>
+<td>17</td>
+<td>17</td>
+<td>17</td>
+</tr>
+<tr>
+<th>E10, Anteil &gt; 20%</th>
+<td>17</td>
+<td>16</td>
+<td>16</td>
+<td>16</td>
+</tr>
+<tr>
+<th>Diesel, Anteil &gt; 1%</th>
+<td>179</td>
+<td>160</td>
+<td>17</td>
+<td>16</td>
+</tr>
+<tr>
+<th>Diesel, Anteil &gt; 5%</th>
+<td>17</td>
+<td>16</td>
+<td>16</td>
+<td>15</td>
+</tr>
+<tr>
+<th>Diesel, Anteil &gt; 20%</th>
+<td>16</td>
+<td>15</td>
+<td>15</td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+</div>
 </div>
 </div>
 </div>
@@ -8254,7 +8392,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Erkenntnis:</strong> 17 E10- und 16 Diesel-Zeitreihen sind auffällig, 15 bzw. 14 davon melden zwei Jahre lang exakt denselben Preis. Das sind keine echten Marktpreise. Wir lassen sie in der Analyse und in Berliner Mittelwerten weg (bereinigte Kopie <code>sauber</code>); in Teil 2 bewerten wir sie getrennt, weil sie auch im Testzeitraum vorkommen dürften.</p>
+<p><strong>Erkenntnis:</strong> 17 E10- und 16 Diesel-Zeitreihen sind auffällig; 15 bzw. 14 davon haben im ganzen Zeitraum nur einen einzigen Preis. Das Histogramm zeigt eine klare Lücke: Fast alle Tankstellen liegen nahe 0 %, die auffälligen fast alle bei 100 %, dazwischen nur einzelne. Die Schwellen bestimmen das Ergebnis deshalb kaum: Bei einem Anteil über 5 % sind es für jede Marktschwelle von 2 bis 8 ct 17 E10- und 15 bis 17 Diesel-Zeitreihen. Nur eine Anteilsschwelle von 1 % zusammen mit einer kleinen Marktschwelle wäre zu streng, dann gälten bis zu 179 Zeitreihen als auffällig. Solche Preise sind keine echten Marktpreise. Wir lassen die auffälligen Zeitreihen in der Analyse und in Berliner Mittelwerten weg (bereinigte Kopie <code>sauber</code>); in Teil 2 bewerten wir sie getrennt, weil solche Zeitreihen auch bei den Test-Tankstellen vorkommen können.</p>
 <h3 id="1.4-Preisniveau-%C3%BCber-die-Zeit">1.4 Preisniveau über die Zeit<a class="anchor-link" href="#1.4-Preisniveau-%C3%BCber-die-Zeit">¶</a></h3>
 </div>
 </div>
@@ -8264,7 +8402,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">tagesmittel</span> <span class="o">=</span> <span class="n">sauber</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"tag"</span><span class="p">)[[</span><span class="s2">"e10_ct"</span><span class="p">,</span> <span class="s2">"diesel_ct"</span><span class="p">]]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
@@ -8293,7 +8431,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[16]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8357,7 +8495,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
@@ -8410,7 +8548,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[17]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8459,7 +8597,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Erkenntnis:</strong> Am 1. April 2026 ändert sich das Muster von einem Tag auf den anderen. Vorher wird der E10-Preis im Mittel 6,1-mal am Tag erhöht und ist morgens am höchsten. Danach gibt es nur noch 0,94 Erhöhungen am Tag, fast alle (99,5 %) um 12 Uhr; der Preis ist kurz vor 12 Uhr am niedrigsten. Diesel verhält sich genauso.</p>
+<p><strong>Erkenntnis:</strong> Am 1. April 2026 ändert sich das Muster von einem Tag auf den anderen. Vorher wird der E10-Preis im Mittel 6,1-mal am Tag erhöht und ist morgens am höchsten. Danach gibt es nur noch 0,94 Erhöhungen am Tag, fast alle (99,5 %) um 12 Uhr; der Preis ist kurz vor 12 Uhr am niedrigsten. Diesel verhält sich genauso. Der Grund ist die 12-Uhr-Regel: Seit dem 01.04.2026 dürfen Tankstellen in Deutschland ihre Preise nur noch einmal am Tag um 12 Uhr erhöhen, senken dürfen sie jederzeit (ADAC 2026). Die übrigen 0,5 % Erhöhungen zu anderen Zeiten passen zu Berichten, dass sich anfangs nicht alle Tankstellen genau daran gehalten haben. Für Teil 2 heißt das: Der Tagesverlauf hängt vom Zeitraum ab. Die Testdaten decken denselben Zeitraum ab wie die Trainingsdaten (1.9), das Modell muss also beide Muster abbilden.</p>
 <h3 id="1.6-Marke-und-Wochentag">1.6 Marke und Wochentag<a class="anchor-link" href="#1.6-Marke-und-Wochentag">¶</a></h3><p>Für jede Tankstelle berechnen wir, wie weit ihr Preis im Mittel vom Berliner Median derselben Stunde abweicht, und mitteln das je Marke. Für den Wochentag vergleichen wir jeden Preis mit dem Mittel derselben Tankstelle in derselben Woche.</p>
 </div>
 </div>
@@ -8469,7 +8607,7 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
@@ -8508,12 +8646,18 @@ Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Zeitra
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Spannweite des Wochentagsprofils E10: 0.64 ct/l
-Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
 </pre>
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8612,7 +8756,7 @@ Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">breit</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">sauber</span><span class="o">.</span><span class="n">pivot</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="s2">"ts_utc"</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="s2">"id"</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">_ct"</span><span class="p">)</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">raster</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">}</span>
@@ -8663,7 +8807,7 @@ Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[19]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8725,13 +8869,212 @@ Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
 <p><strong>Erkenntnis:</strong> Der Preis vor 24 Stunden hängt am engsten mit dem heutigen Preis zusammen (E10: r = 0,987, Diesel: r = 0,989), enger als der Preis vor 48 oder 168 Stunden. Wegen R² = r² würde er allein schon rund 97 % der Streuung erklären. Ein Teil davon kommt aber nur vom gemeinsamen Preisniveau, das sich über die zwei Jahre stark ändert (1.4). E10 und Diesel derselben Tankstelle korrelieren ebenfalls sehr hoch (r = 0,974).</p>
 <h3 id="1.8-Was-lernen-wir-daraus?">1.8 Was lernen wir daraus?<a class="anchor-link" href="#1.8-Was-lernen-wir-daraus?">¶</a></h3><ul>
 <li>Zeilen gibt es fast nur während der Öffnungszeiten, fehlende Preise nur am Tagesanfang; Verzögerungen bilden wir deshalb auf einem Stundenraster.</li>
-<li>17 E10- und 16 Diesel-Zeitreihen haben dauerhaft konstante, falsche Preise; sie fehlen in Berliner Mittelwerten.</li>
+<li>17 E10- und 16 Diesel-Zeitreihen gehen den Markt nicht mit, meist mit einem einzigen Preis im ganzen Zeitraum; sie fehlen in Berliner Mittelwerten.</li>
 <li>Das Preisniveau springt im März 2026, und seit dem 1. April 2026 gibt es nur noch eine Erhöhung um 12 Uhr.</li>
 <li>Die Marke verschiebt das Preisniveau um wenige Cent, der Wochentag kaum.</li>
 <li>Der Preis vor 24 Stunden ist unter den erlaubten Werten der beste einzelne Hinweis auf den Preis.</li>
 </ul>
 <h3 id="1.9-Testdaten-(nur-Struktur)">1.9 Testdaten (nur Struktur)<a class="anchor-link" href="#1.9-Testdaten-(nur-Struktur)">¶</a></h3><p>Laut Aufgabenstellung untersuchen wir die Testdaten nur strukturell, also welche Informationen für eine Vorhersage vorliegen, und werten sie nicht statistisch aus.</p>
-<p><strong>Offen:</strong> Hat die Testdatei dieselben Spalten und Datentypen? Enthält sie dieselben Tankstellen? Welchen Zeitraum deckt sie ab, und schließt er direkt an die Trainingsdaten an? Wo fehlen Werte?</p>
+<p>Wir vergleichen dazu nur den Aufbau: Spalten, Tankstellen, Zeitraum, Stammdaten und die Stellen, an denen Preise fehlen. Die Preise selbst schauen wir nicht an.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=38ad2525">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">TESTDATEI</span> <span class="o">=</span> <span class="n">DATEI</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"_train"</span><span class="p">,</span> <span class="s2">"_test"</span><span class="p">)</span>
+<span class="n">test</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">TESTDATEI</span><span class="p">,</span> <span class="n">usecols</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">spalten</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">spalten</span><span class="p">)</span>
+<span class="n">kopf</span> <span class="o">=</span> <span class="p">{</span><span class="n">d</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">nrows</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="p">[</span><span class="n">DATEI</span><span class="p">,</span> <span class="n">TESTDATEI</span><span class="p">]}</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Gleiche Spalten in gleicher Reihenfolge:"</span><span class="p">,</span> <span class="n">kopf</span><span class="p">[</span><span class="n">DATEI</span><span class="p">]</span> <span class="o">==</span> <span class="n">kopf</span><span class="p">[</span><span class="n">TESTDATEI</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tankstellen, die in beiden Dateien vorkommen:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">)</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="n">test</span><span class="p">[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Marken im Test, die im Training fehlen:"</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">test</span><span class="p">[</span><span class="s2">"brand"</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">)</span> <span class="o">-</span> <span class="nb">set</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"brand"</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Postleitzahlen im Test, die im Training fehlen: "</span>
+      <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">test</span><span class="p">[</span><span class="s1">'post_code'</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="nb">set</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">'post_code'</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">))</span><span class="si">}</span><span class="s2"> von </span><span class="si">{</span><span class="n">test</span><span class="p">[</span><span class="s1">'post_code'</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Spalten mit fehlenden Werten im Test:"</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">test</span><span class="o">.</span><span class="n">columns</span><span class="p">[</span><span class="n">test</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">any</span><span class="p">()]),</span>
+      <span class="s2">"| E10 und Diesel fehlen immer gemeinsam:"</span><span class="p">,</span> <span class="p">(</span><span class="n">test</span><span class="p">[</span><span class="s2">"e10_median"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span> <span class="o">==</span> <span class="n">test</span><span class="p">[</span><span class="s2">"diesel_median"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">())</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
+
+<span class="n">n_std_test</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">test</span><span class="p">[[</span><span class="s2">"date"</span><span class="p">,</span> <span class="s2">"time"</span><span class="p">]]</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">())</span>
+<span class="n">je_marke</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"Training"</span><span class="p">:</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"brand"</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">(),</span>
+                         <span class="s2">"Test"</span><span class="p">:</span> <span class="n">test</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"brand"</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()})</span><span class="o">.</span><span class="n">rename_axis</span><span class="p">(</span><span class="s2">"Tankstellen je Marke"</span><span class="p">)</span>
+<span class="n">struktur</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">"Training"</span><span class="p">:</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">n_tank</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"tag"</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="o">.</span><span class="n">date</span><span class="p">(),</span> <span class="n">df</span><span class="p">[</span><span class="s2">"tag"</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="o">.</span><span class="n">date</span><span class="p">(),</span> <span class="n">n_std</span><span class="p">,</span>
+                 <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="p">(</span><span class="n">n_std</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">n_tank</span><span class="p">)</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">df</span><span class="p">[</span><span class="s1">'e10_median'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.2%</span><span class="si">}</span><span class="s2">"</span><span class="p">],</span>
+    <span class="s2">"Test"</span><span class="p">:</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">test</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">test</span><span class="p">[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">(),</span> <span class="n">test</span><span class="p">[</span><span class="s2">"date"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="n">test</span><span class="p">[</span><span class="s2">"date"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="n">n_std_test</span><span class="p">,</span>
+             <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">test</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="p">(</span><span class="n">n_std_test</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">test</span><span class="p">[</span><span class="s1">'id'</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">())</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">test</span><span class="p">[</span><span class="s1">'e10_median'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.2%</span><span class="si">}</span><span class="s2">"</span><span class="p">],</span>
+<span class="p">},</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"Zeilen"</span><span class="p">,</span> <span class="s2">"Tankstellen"</span><span class="p">,</span> <span class="s2">"erster Tag"</span><span class="p">,</span> <span class="s2">"letzter Tag"</span><span class="p">,</span> <span class="s2">"Stunden"</span><span class="p">,</span> <span class="s2">"vorhandene Tankstellen-Stunden"</span><span class="p">,</span> <span class="s2">"Zeilen ohne Preis"</span><span class="p">])</span>
+<span class="k">del</span> <span class="n">test</span>
+<span class="n">display</span><span class="p">(</span><span class="n">struktur</span><span class="p">)</span>
+<span class="n">je_marke</span><span class="o">.</span><span class="n">T</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Gleiche Spalten in gleicher Reihenfolge: True
+Tankstellen, die in beiden Dateien vorkommen: 0
+Marken im Test, die im Training fehlen: []
+Postleitzahlen im Test, die im Training fehlen: 13 von 41
+Spalten mit fehlenden Werten im Test: ['house_number', 'e10_median', 'diesel_median'] | E10 und Diesel fehlen immer gemeinsam: True
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Training</th>
+<th>Test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Zeilen</th>
+<td>2,749,829</td>
+<td>719,014</td>
+</tr>
+<tr>
+<th>Tankstellen</th>
+<td>179</td>
+<td>46</td>
+</tr>
+<tr>
+<th>erster Tag</th>
+<td>2024-11-11</td>
+<td>2024-11-11</td>
+</tr>
+<tr>
+<th>letzter Tag</th>
+<td>2026-11-08</td>
+<td>2026-11-08</td>
+</tr>
+<tr>
+<th>Stunden</th>
+<td>17472</td>
+<td>17472</td>
+</tr>
+<tr>
+<th>vorhandene Tankstellen-Stunden</th>
+<td>87.9%</td>
+<td>89.5%</td>
+</tr>
+<tr>
+<th>Zeilen ohne Preis</th>
+<td>1.82%</td>
+<td>2.23%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th>Tankstellen je Marke</th>
+<th>AGIP ENI</th>
+<th>ARAL</th>
+<th>ESSO</th>
+<th>HEM</th>
+<th>JET</th>
+<th>STAR</th>
+<th>Shell</th>
+<th>Sprint</th>
+<th>TotalEnergies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Training</th>
+<td>6</td>
+<td>46</td>
+<td>16</td>
+<td>10</td>
+<td>12</td>
+<td>13</td>
+<td>33</td>
+<td>15</td>
+<td>28</td>
+</tr>
+<tr>
+<th>Test</th>
+<td>5</td>
+<td>5</td>
+<td>6</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f13b8927">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p><strong>Erkenntnis:</strong> Die Testdatei hat dieselben Spalten und Datentypen wie die Trainingsdatei. Sie enthält aber <strong>46 andere Tankstellen im selben Zeitraum</strong> (11.11.2024 bis 08.11.2026); keine Tankstelle kommt in beiden Dateien vor. Getestet wird also nicht ein späterer Zeitraum, sondern ob das Modell für Tankstellen funktioniert, die es nie gesehen hat. Für eine Vorhersage liegt Folgendes vor:</p>
+<ul>
+<li><strong>Eigene Preisgeschichte:</strong> Für jede Test-Tankstelle liegen die Preise über den ganzen Zeitraum vor. Die Verzögerungen bis <em>t</em> − 24 h lassen sich also genauso bilden wie im Training.</li>
+<li><strong>Stammdaten:</strong> Alle neun Marken kommen auch im Training vor (im Test 5 bis 6 Tankstellen je Marke, im Training 6 bis 46). Dagegen fehlen 13 der 41 Postleitzahlen im Training. Die Postleitzahl eignet sich deshalb nicht als kategoriales Merkmal, die Tankstellen-ID ebenso wenig.</li>
+<li><strong>Lücken:</strong> Wie im Training gibt es Zeilen fast nur zu den Öffnungszeiten (89,5 % der Tankstellen-Stunden), und 2,23 % der Zeilen haben keinen Preis, immer für beide Kraftstoffe. Den letzten bekannten Preis fortzuschreiben ist also auch im Test nötig.</li>
+<li><strong>Berliner Mittel:</strong> Die Preise der Trainings-Tankstellen bei <em>t</em> − 24 h sind bekannt. Daraus lässt sich das Marktniveau auch für die Test-Tankstellen berechnen.</li>
+</ul>
+<p>Für Teil 2 folgt daraus: Das Modell darf nichts lernen, was an einer einzelnen Tankstelle hängt, und die Validierung muss ganze Tankstellen zurückhalten (3.2).</p>
 </div>
 </div>
 </div>
@@ -8811,7 +9154,7 @@ Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">baue_merkmale</span><span class="p">(</span><span class="n">daten</span><span class="p">,</span> <span class="n">kraftstoff</span><span class="p">,</span> <span class="n">ausschluss</span><span class="o">=</span><span class="nb">frozenset</span><span class="p">(),</span> <span class="n">vorlauf</span><span class="o">=</span><span class="mi">24</span><span class="p">):</span>
@@ -8876,7 +9219,13 @@ Spannweite des Wochentagsprofils Diesel: 1.38 ct/l
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>E10: 2,699,864 Zeilen, 14 Spalten
-preis_lag24 = Rohpreis bei t - 24 h: True
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>preis_lag24 = Rohpreis bei t - 24 h: True
 ziel = Rohpreis bei t: True
 </pre>
 </div>
@@ -8888,7 +9237,7 @@ ziel = Rohpreis bei t: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Korrelation der numerischen E10-Merkmale mit dem Ziel (Stichprobe ohne auffällige Tankstellen)</span>
@@ -8914,7 +9263,7 @@ ziel = Rohpreis bei t: True
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[21]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[11]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8996,7 +9345,7 @@ ziel = Rohpreis bei t: True
 <p><strong>Offen:</strong> dieselbe Kontrolle (Leckage und Korrelation) für Diesel.</p>
 <h2 id="3.-G%C3%BCtema%C3%9Fe">3. Gütemaße<a class="anchor-link" href="#3.-G%C3%BCtema%C3%9Fe">¶</a></h2><h3 id="3.1-Genauigkeit">3.1 Genauigkeit<a class="anchor-link" href="#3.1-Genauigkeit">¶</a></h3><p>$$\text{RMSE} = \sqrt{\frac{1}{N}\sum_{s,t} (y_{s,t} - \hat y_{s,t})^2}$$</p>
 <p>Der RMSE ist die Wurzel aus dem mittleren quadratischen Fehler (MSE). Er gibt den typischen Fehler in Cent je Liter an, große Fehler zählen dabei stärker. Wir berechnen ihn getrennt für E10 und Diesel und zusätzlich je Stunde. Das R² verwenden wir nicht als Hauptmaß, weil es wegen der großen Niveauänderungen auch bei schwachen Modellen hoch ausfällt.</p>
-<h3 id="3.2-Validierung">3.2 Validierung<a class="anchor-link" href="#3.2-Validierung">¶</a></h3><p>Ein Modell muss auf Daten bewertet werden, die es beim Training nicht gesehen hat. Dafür nutzen wir in Teil 2 eine Kreuzvalidierung, mischen die Stunden aber nicht zufällig: Sonst lägen Stunden desselben Tages im Training und in der Validierung, und der Fehler sähe zu gut aus. Stattdessen trainieren wir immer auf früheren Wochen und validieren auf den folgenden Wochen, für mehrere solche Blöcke nacheinander. Zwischen Training und Validierung lassen wir mindestens 24 Stunden Abstand. Die Testdaten nutzen wir erst ganz zum Schluss.</p>
+<h3 id="3.2-Validierung">3.2 Validierung<a class="anchor-link" href="#3.2-Validierung">¶</a></h3><p>Ein Modell muss auf Daten bewertet werden, die es beim Training nicht gesehen hat. Dafür nutzen wir in Teil 2 eine K-fache Kreuzvalidierung. Die Testdaten enthalten andere Tankstellen im selben Zeitraum (1.9). Deshalb verteilen wir nicht einzelne Stunden zufällig auf die Folds, sondern ganze Tankstellen: Alle Zeilen einer Tankstelle liegen im selben Fold. Sonst lägen benachbarte Stunden derselben Tankstelle im Training und in der Validierung, und der Fehler sähe zu gut aus. So entspricht die Validierung der Testsituation, nämlich einer Vorhersage für Tankstellen, die das Modell nie gesehen hat. Die Merkmale jeder Zeile reichen dabei weiterhin nur bis <em>t</em> − 24 h zurück. Die Testdaten nutzen wir erst ganz zum Schluss.</p>
 <h3 id="3.3-Monet%C3%A4res-Ma%C3%9F">3.3 Monetäres Maß<a class="anchor-link" href="#3.3-Monet%C3%A4res-Ma%C3%9F">¶</a></h3><p>Die Vorhersage soll helfen, zur günstigsten Stunde zu tanken. Ähnlich wie bei einer Kostenfunktion (Vorlesung 5) messen wir deshalb auch, wie viel Geld eine gute Vorhersage spart. Dazu nehmen wir an, dass ein Fahrer jeden Tag 50 Liter an seiner Tankstelle tankt, und zwar in der Stunde, die laut Vorhersage am günstigsten ist.</p>
 <ul>
 <li><strong>Ersparnis:</strong> tatsächliches Tagesmittel minus tatsächlicher Preis in der gewählten Stunde.</li>
@@ -9012,7 +9361,7 @@ ziel = Rohpreis bei t: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">tageswerte</span> <span class="o">=</span> <span class="n">sauber</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"tag"</span><span class="p">],</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[[</span><span class="s2">"e10_ct"</span><span class="p">,</span> <span class="s2">"diesel_ct"</span><span class="p">]]</span><span class="o">.</span><span class="n">agg</span><span class="p">([</span><span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"min"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">])</span>
@@ -9036,7 +9385,7 @@ ziel = Rohpreis bei t: True
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[22]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9113,6 +9462,17 @@ ziel = Rohpreis bei t: True
 </div>
 </div>
 </div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=62b155f8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="Ausblick-auf-Teil-2">Ausblick auf Teil 2<a class="anchor-link" href="#Ausblick-auf-Teil-2">¶</a></h2><p>Als eines der Verfahren wollen wir in Teil 2 Boosting mit Regressionsbäumen einsetzen (Vorlesung 8). Dafür wollen wir den <code>HistGradientBoostingRegressor</code> aus scikit-learn nehmen, weil wir hoffen, dass er bei rund 2,7 Mio. Zeilen je Kraftstoff schneller ist als der <code>GradientBoostingRegressor</code> aus scikit-learn.</p>
+</div>
+</div>
+</div>
+</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d2884e17">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -9123,6 +9483,7 @@ ziel = Rohpreis bei t: True
 <li>Daten: Tankerkönig, Spritpreisdaten der Markttransparenzstelle für Kraftstoffe, <a href="https://tankerkoenig.de">https://tankerkoenig.de</a> (vorverarbeitet von Anja Hirsch, im Kurs bereitgestellt).</li>
 <li>Aufgabenstellung des Kurses.</li>
 <li>Vorlesungsfolien Data Mining, Foliensätze 2–8.</li>
+<li>ADAC (2026): Neue Preis-Regeln seit April 2026: Wann ist Tanken am günstigsten? <a href="https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/spritpreise-schwankungen/">https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/spritpreise-schwankungen/</a></li>
 </ul>
 <h2 id="KI-Verzeichnis">KI-Verzeichnis<a class="anchor-link" href="#KI-Verzeichnis">¶</a></h2><table>
 <thead>

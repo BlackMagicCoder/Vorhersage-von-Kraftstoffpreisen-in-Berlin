@@ -11,10 +11,11 @@ Teil 1 (Zwischenabgabe) im Notebook `Vorhersage-von-Kraftstoffpreisen-in-Berlin.
 
 ## Daten
 
-Die Daten liegen nicht im Repository. Die Trainingsdatei aus dem Kurs unter folgendem Pfad ablegen:
+Die Daten liegen nicht im Repository. Trainings- und Testdatei aus dem Kurs unter folgenden Pfaden ablegen:
 
 ```
 data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_train.csv
+data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_test.csv
 ```
 
 ## Ausführen
