@@ -7808,25 +7808,6 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b19fb94d">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Offene-Punkte-bis-zur-Zwischenabgabe-(14.12.2026)">Offene Punkte bis zur Zwischenabgabe (14.12.2026)<a class="anchor-link" href="#Offene-Punkte-bis-zur-Zwischenabgabe-(14.12.2026)">¶</a></h2><p>Diese Zelle ist nur unsere Arbeitsliste und wird vor der Abgabe gelöscht.</p>
-<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Abschnitt 3.2 gegenlesen: Nach der neuen Aufteilung (Testzeiträume) hält die Validierung jetzt Zeitblöcke und zugleich Tankstellen zurück. Passt das für uns?</li>
-<li class="task-list-item"><input checked="" class="task-list-item-checkbox" disabled="" type="checkbox"/>Diesel in Abschnitt 2 gegenprüfen: Merkmale, Leckage-Kontrolle und Korrelationen laufen jetzt für E10 und Diesel.</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Alle Erkenntnis-Texte gegenlesen und in eigenen Worten anpassen.</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Quellen und KI-Verzeichnis vervollständigen (auch die von der Kommilitonin genutzten Hilfsmittel).</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Notebook einmal komplett neu ausführen und als HTML exportieren (Abgabe als Notebook und HTML).</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" type="checkbox"/>Präsentation für den 15.12.2026 vorbereiten.</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e86b82ee">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8221,7 +8202,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Erkenntnis:</strong> Nur 88,0 % aller Tankstellen-Stunden des Trainingsteils sind vorhanden, weil es Zeilen fast nur während der Öffnungszeiten gibt. Verzögerungen bilden wir deshalb über die Zeit auf einem Stundenraster, nicht über die Zeilenzahl; das Raster läuft auch durch die Testfenster und ist dort leer. 1,68 % der Zeilen haben keinen Preis, und zwar immer für beide Kraftstoffe und immer am Anfang eines Tages. Für Merkmale nehmen wir dann den letzten bekannten Preis, als Zielwert verwenden wir diese Zeilen nicht.</p>
-<h3 id="1.3-Gibt-es-falsche-Werte?-Tankstellen,-die-den-Markt-nicht-mitgehen">1.3 Gibt es falsche Werte? Tankstellen, die den Markt nicht mitgehen<a class="anchor-link" href="#1.3-Gibt-es-falsche-Werte?-Tankstellen,-die-den-Markt-nicht-mitgehen">¶</a></h3><p>Dass ein Preis lange gleich bleibt, ist allein noch kein Fehler: Seit dem 01.04.2026 ändern viele Tankstellen ihren Preis nur einmal am Tag (1.5), und nachts gibt es kaum Zeilen. Auffällig ist ein Preis, der gleich bleibt, <strong>während sich der Berliner Markt deutlich bewegt</strong>. Wir gehen so vor:</p>
+<h3 id="1.3-Gibt-es-falsche-Werte?-Tankstellen,-die-den-Markt-nicht-mitgehen">1.3 Gibt es falsche Werte? Tankstellen, die den Markt nicht mitgehen<a class="anchor-link" href="#1.3-Gibt-es-falsche-Werte?-Tankstellen,-die-den-Markt-nicht-mitgehen">¶</a></h3><p>Dass ein Preis lange gleich bleibt, ist allein noch kein Fehler: Seit dem 01.04.2026 erhöhen die Tankstellen ihren Preis nur noch einmal am Tag (1.5), und nachts gibt es kaum Zeilen. Auffällig ist ein Preis, der gleich bleibt, <strong>während sich der Berliner Markt deutlich bewegt</strong>. Wir gehen so vor:</p>
 <ol>
 <li><strong>Marktpreis:</strong> Median aller Tankstellen je Stunde, über 24 Stunden gemittelt. So zählt der normale Tagesverlauf nicht als Marktbewegung. In den Testfenstern bleibt der Marktpreis leer, wir schreiben ihn nicht über die Fenster hinweg fort.</li>
 <li>Für jeden <strong>Block ohne Preisänderung</strong> einer Zeitreihe (Tankstelle × Kraftstoff) bestimmen wir, wie weit sich dieser Marktpreis in den Stunden des Blocks bewegt hat (Spannweite, höchster minus niedrigster Wert). Ein Block endet spätestens vor einem Testfenster; nächtliche Lücken unterbrechen ihn dagegen nicht.</li>
@@ -8622,7 +8603,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Erkenntnis:</strong> Am 1. April 2026 ändert sich das Muster von einem Tag auf den anderen. Vorher wird der E10-Preis im Mittel 6,1-mal am Tag erhöht und ist morgens am höchsten. Danach gibt es nur noch 0,94 Erhöhungen am Tag, fast alle (99,5 %) um 12 Uhr; der Preis ist kurz vor 12 Uhr am niedrigsten. Diesel verhält sich genauso. Der Grund ist die 12-Uhr-Regel: Seit dem 01.04.2026 dürfen Tankstellen in Deutschland ihre Preise nur noch einmal am Tag um 12 Uhr erhöhen, senken dürfen sie jederzeit (ADAC 2026). Die übrigen 0,5 % Erhöhungen zu anderen Zeiten passen zu Berichten, dass sich anfangs nicht alle Tankstellen genau daran gehalten haben. Für Teil 2 heißt das: Der Tagesverlauf hängt vom Zeitraum ab. Ein Testzeitraum liegt vor, der andere nach dem 01.04.2026 (1.9), das Modell muss also beide Muster abbilden.</p>
+<p><strong>Erkenntnis:</strong> Am 1. April 2026 ändert sich das Muster von einem Tag auf den anderen. Vorher wird der E10-Preis im Mittel 6,1-mal am Tag erhöht und ist morgens am höchsten. Danach gibt es nur noch 0,94 Erhöhungen am Tag, fast alle (99,5 %) um 12 Uhr; der Preis ist kurz vor 12 Uhr am niedrigsten. Diesel verhält sich genauso. Der Grund ist die 12-Uhr-Regel: Seit dem 01.04.2026 dürfen Tankstellen in Deutschland ihre Preise nur noch einmal am Tag um 12 Uhr erhöhen, senken dürfen sie jederzeit (ADAC 2026). Die übrigen 0,5 % Erhöhungen zu anderen Zeiten passen zu Berichten, dass sich anfangs nicht alle Tankstellen genau daran gehalten haben (ZDFheute 2026). Für Teil 2 heißt das: Der Tagesverlauf hängt vom Zeitraum ab. Ein Testzeitraum liegt vor, der andere nach dem 01.04.2026 (1.9), das Modell muss also beide Muster abbilden.</p>
 <h3 id="1.6-Marke-und-Wochentag">1.6 Marke und Wochentag<a class="anchor-link" href="#1.6-Marke-und-Wochentag">¶</a></h3><p>Für jede Tankstelle berechnen wir, wie weit ihr Preis im Mittel vom Berliner Median derselben Stunde abweicht, und mitteln das je Marke. Für den Wochentag vergleichen wir jeden Preis mit dem Mittel derselben Tankstelle in derselben Woche.</p>
 </div>
 </div>
@@ -8958,13 +8939,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <pre>Gleiche Spalten in gleicher Reihenfolge: True
 Tankstellen, die in beiden Dateien vorkommen: 0 | Tankstellen der Trainingsdatei mit Zeilen in den Testfenstern: 179
 Marken im Test, die im Training fehlen: []
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Postleitzahlen im Test, die im Training fehlen: 13 von 41
+Postleitzahlen im Test, die im Training fehlen: 13 von 41
 Spalten mit fehlenden Werten im Test: ['house_number', 'e10_median', 'diesel_median'] | E10 und Diesel fehlen immer gemeinsam: True
 </pre>
 </div>
@@ -9608,6 +9583,7 @@ Diesel: Korrelation Entfernung - mittlere Preisabweichung je Tankstelle: -0.114,
 <li>Vorgabe der Lehrenden zur Aufteilung in Trainings- und Testzeiträume (Mitteilung im Kurs, Dezember 2026) und mündliche Auskunft des Dozenten zur 24-Stunden-Regel bei den Test-Tankstellen (08.12.2026).</li>
 <li>Vorlesungsfolien Data Mining, Foliensätze 2–8.</li>
 <li>ADAC (2026): Neue Preis-Regeln seit April 2026: Wann ist Tanken am günstigsten? <a href="https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/spritpreise-schwankungen/">https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/spritpreise-schwankungen/</a></li>
+<li>ZDFheute (2026): Kartellamt: Viele Tankstellen halten 12-Uhr-Regel nicht exakt ein. <a href="https://www.zdfheute.de/politik/deutschland/kartellamt-verstoesse-12-uhr-regel-an-tankstellen-100.html">https://www.zdfheute.de/politik/deutschland/kartellamt-verstoesse-12-uhr-regel-an-tankstellen-100.html</a></li>
 </ul>
 <h2 id="KI-Verzeichnis">KI-Verzeichnis<a class="anchor-link" href="#KI-Verzeichnis">¶</a></h2><table>
 <thead>
@@ -9622,8 +9598,12 @@ Diesel: Korrelation Entfernung - mittlere Preisabweichung je Tankstelle: -0.114,
 <td>Erklärung der Aufgabenstellung; Ideen für Arbeitsaufteilung und Notebook-Struktur; erste Sichtung der Trainingsdaten und Vergleich einfacher Benchmark-Ideen</td>
 </tr>
 <tr>
-<td>Claude (Anthropic)</td>
+<td>Claude (Anthropic), Modelle Claude Fable 5.2 und Claude Opus 5.5 (über Claude Code)</td>
 <td>Unterstützung beim Code der deskriptiven Analyse (Laden, Zeitstempel, Prüfungen, Grafiken) und der Merkmalskonstruktion; Formulierungshilfe für die Texte; Kürzung und Überarbeitung des Notebooks</td>
+</tr>
+<tr>
+<td>Claude (Anthropic), Modell Claude Opus</td>
+<td>Unterstützung beim Merkmalscheck, bei der Leckage-Kontrolle und den Korrelationen für Diesel sowie beim Merkmal Entfernung zum Zentrum</td>
 </tr>
 </tbody>
 </table>
