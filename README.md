@@ -4,7 +4,7 @@ Gruppenprojekt im Kurs Data Mining (HTW Berlin, WiSe 2026/27): Vorhersage des st
 
 Teil 1 (Zwischenabgabe) im Notebook `Vorhersage-von-Kraftstoffpreisen-in-Berlin.ipynb`:
 
-1. Deskriptive Analyse der Trainingsdaten
+1. Deskriptive Analyse der Trainingsteile
 2. Merkmale (inkl. leckagefreier Merkmalskonstruktion)
 3. Gütemaße (MSE/RMSE, monetäres Maß)
 4. Benchmark (nur Beschreibung, Umsetzung in Teil 2)
@@ -17,6 +17,8 @@ Die Daten liegen nicht im Repository. Trainings- und Testdatei aus dem Kurs unte
 data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_train.csv
 data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_test.csv
 ```
+
+Aufteilung nach Vorgabe der Lehrenden: Getestet wird in den Zeiträumen 12.01.–22.02.2026 und 28.09.–08.11.2026 (lokale Kalendertage), sowohl in der Trainings- als auch in der Testdatei. Trainiert und validiert wird nur mit den übrigen Zeiträumen der Trainingsdatei; von der Testdatei werden nur die Zeilen in den Testzeiträumen verwendet. Das Notebook trennt die Daten direkt nach dem Laden.
 
 ## Ausführen
 
