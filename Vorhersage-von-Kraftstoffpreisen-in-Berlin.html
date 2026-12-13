@@ -7824,7 +7824,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
@@ -7926,7 +7926,7 @@ Trainingsteil: 2,433,374 Zeilen; Testfenster: 316,455 Zeilen
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">uebersicht</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
@@ -8074,7 +8074,7 @@ Trainingsteil: 2,433,374 Zeilen; Testfenster: 316,455 Zeilen
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[2]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[16]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8151,7 +8151,7 @@ Trainingsteil: 2,433,374 Zeilen; Testfenster: 316,455 Zeilen
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">raster</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">date_range</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ts_utc"</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="n">freq</span><span class="o">=</span><span class="s2">"h"</span><span class="p">)</span>  <span class="c1"># lückenloses Raster für Verzögerungen</span>
@@ -8182,13 +8182,7 @@ Trainingsteil: 2,433,374 Zeilen; Testfenster: 316,455 Zeilen
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Vorhandene Tankstellen-Stunden: 88.0%; Tankstellen mit Daten zu jeder Stunde: 100
 Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
+Fehlende Preise bilden immer einen Block ab der ersten Zeile des Tages: True
 </pre>
 </div>
 </div>
@@ -8217,7 +8211,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">MARKT_SCHWELLE</span> <span class="o">=</span> <span class="mf">3.0</span>    <span class="c1"># ct/l: so weit muss sich der Markt bewegen, damit ein unveränderter Preis auffällt</span>
@@ -8293,18 +8287,12 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>E10: 17 auffällige Zeitreihen, davon 15 mit nur einem Preis im ganzen Trainingsteil
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Trainingsteil
+Diesel: 16 auffällige Zeitreihen, davon 14 mit nur einem Preis im ganzen Trainingsteil
 </pre>
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[4]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8394,7 +8382,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Erkenntnis:</strong> 17 E10- und 16 Diesel-Zeitreihen sind auffällig; 15 bzw. 14 davon haben im ganzen Trainingsteil nur einen einzigen Preis. Das Histogramm zeigt eine klare Lücke: Fast alle Tankstellen liegen nahe 0 %, die auffälligen fast alle bei 100 %, dazwischen nur einzelne. Die Schwellen bestimmen das Ergebnis deshalb kaum: Bei einem Anteil über 5 % sind es für jede Marktschwelle von 2 bis 8 ct 16 bis 17 E10- und 15 bis 17 Diesel-Zeitreihen. Nur eine Anteilsschwelle von 1 % zusammen mit einer kleinen Marktschwelle wäre zu streng, dann gälten bis zu 179 Zeitreihen als auffällig. Solche Preise sind keine echten Marktpreise. Wir lassen die auffälligen Zeitreihen in der Analyse und in Berliner Mittelwerten weg (bereinigte Kopie <code>sauber</code>); in Teil 2 bewerten wir sie getrennt, weil solche Zeitreihen auch bei den Test-Tankstellen vorkommen können.</p>
+<p><strong>Erkenntnis:</strong> 17 E10- und 16 Diesel-Zeitreihen sind auffällig; 15 bzw. 14 davon haben im ganzen Trainingsteil nur einen einzigen Preis. Das Histogramm zeigt eine klare Lücke: Fast alle Tankstellen liegen nahe 0 %, die auffälligen fast alle bei 100 %, dazwischen nur einzelne. Die Schwellen bestimmen das Ergebnis deshalb kaum: Bei einem Anteil über 5 % sind es für jede Marktschwelle von 2 bis 8 ct 16 bis 17 E10- und 15 bis 17 Diesel-Zeitreihen. Nur eine Anteilsschwelle von 1 % zusammen mit einer kleinen Marktschwelle wäre zu streng, dann gälten bis zu 179 Zeitreihen als auffällig. Die Preise der auffälligen Zeitreihen sind keine echten Marktpreise. Wir lassen die auffälligen Zeitreihen in der Analyse und in Berliner Mittelwerten weg (bereinigte Kopie <code>sauber</code>); in Teil 2 bewerten wir sie getrennt, weil solche Zeitreihen auch bei den Test-Tankstellen vorkommen können.</p>
 <h3 id="1.4-Preisniveau-%C3%BCber-die-Zeit">1.4 Preisniveau über die Zeit<a class="anchor-link" href="#1.4-Preisniveau-%C3%BCber-die-Zeit">¶</a></h3>
 </div>
 </div>
@@ -8404,7 +8392,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">tagesmittel</span> <span class="o">=</span> <span class="n">sauber</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"tag"</span><span class="p">)[[</span><span class="s2">"e10_ct"</span><span class="p">,</span> <span class="s2">"diesel_ct"</span><span class="p">]]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
@@ -8437,7 +8425,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[19]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8501,7 +8489,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
@@ -8554,7 +8542,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[20]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8603,7 +8591,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Erkenntnis:</strong> Am 1. April 2026 ändert sich das Muster von einem Tag auf den anderen. Vorher wird der E10-Preis im Mittel 6,1-mal am Tag erhöht und ist morgens am höchsten. Danach gibt es nur noch 0,94 Erhöhungen am Tag, fast alle (99,5 %) um 12 Uhr; der Preis ist kurz vor 12 Uhr am niedrigsten. Diesel verhält sich genauso. Der Grund ist die 12-Uhr-Regel: Seit dem 01.04.2026 dürfen Tankstellen in Deutschland ihre Preise nur noch einmal am Tag um 12 Uhr erhöhen, senken dürfen sie jederzeit (ADAC 2026). Die übrigen 0,5 % Erhöhungen zu anderen Zeiten passen zu Berichten, dass sich anfangs nicht alle Tankstellen genau daran gehalten haben (ZDFheute 2026). Für Teil 2 heißt das: Der Tagesverlauf hängt vom Zeitraum ab. Ein Testzeitraum liegt vor, der andere nach dem 01.04.2026 (1.9), das Modell muss also beide Muster abbilden.</p>
+<p><strong>Erkenntnis:</strong> Am 1. April 2026 ändert sich das Muster von einem Tag auf den anderen. Vorher wird der E10-Preis im Mittel 6,1-mal am Tag erhöht und ist morgens am höchsten. Danach gibt es nur noch 0,94 Erhöhungen am Tag, fast alle (99,5 %) um 12 Uhr; der Preis ist kurz vor 12 Uhr am niedrigsten. Diesel verhält sich genauso. Der Grund ist die 12-Uhr-Regel: Seit dem 01.04.2026 dürfen Tankstellen in Deutschland ihre Preise nur noch einmal am Tag um 12 Uhr erhöhen, senken dürfen sie jederzeit (ADAC 2026). Die übrigen 0,5 % Erhöhungen zu anderen Zeiten passen zu Berichten, dass sich anfangs nicht alle Tankstellen genau daran gehalten haben (ZDFheute 2026). Für Teil 2 heißt das: Der Tagesverlauf hängt vom Zeitraum ab, das Modell muss also beide Muster abbilden.</p>
 <h3 id="1.6-Marke-und-Wochentag">1.6 Marke und Wochentag<a class="anchor-link" href="#1.6-Marke-und-Wochentag">¶</a></h3><p>Für jede Tankstelle berechnen wir, wie weit ihr Preis im Mittel vom Berliner Median derselben Stunde abweicht, und mitteln das je Marke. Für den Wochentag vergleichen wir jeden Preis mit dem Mittel derselben Tankstelle in derselben Woche.</p>
 </div>
 </div>
@@ -8613,7 +8601,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
@@ -8626,13 +8614,13 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <span class="n">ax</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
 <span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Mittlere Abweichung vom Berliner Median je Marke"</span><span class="p">,</span> <span class="n">xlabel</span><span class="o">=</span><span class="s2">""</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">"Abweichung [ct/l]"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<span class="n">display</span><span class="p">(</span><span class="n">marken</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
 
 <span class="n">kw</span> <span class="o">=</span> <span class="n">sauber</span><span class="p">[</span><span class="s2">"tag"</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">to_period</span><span class="p">(</span><span class="s2">"W"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">:</span>
     <span class="n">wochabw</span> <span class="o">=</span> <span class="n">sauber</span><span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">_ct"</span><span class="p">]</span> <span class="o">-</span> <span class="n">sauber</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="n">sauber</span><span class="p">[</span><span class="s2">"id"</span><span class="p">],</span> <span class="n">kw</span><span class="p">],</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">_ct"</span><span class="p">]</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="s2">"mean"</span><span class="p">)</span>
     <span class="n">profil</span> <span class="o">=</span> <span class="n">wochabw</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">sauber</span><span class="p">[</span><span class="s2">"ts"</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">day_of_week</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"float64"</span><span class="p">)</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Spannweite des Wochentagsprofils </span><span class="si">{</span><span class="n">LABEL</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">profil</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">profil</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> ct/l"</span><span class="p">)</span>
-<span class="n">marken</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8650,21 +8638,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Spannweite des Wochentagsprofils E10: 0.78 ct/l
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Spannweite des Wochentagsprofils Diesel: 1.44 ct/l
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
     .dataframe tbody tr th:only-of-type {
@@ -8743,6 +8717,14 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 </div>
 </div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Spannweite des Wochentagsprofils E10: 0.78 ct/l
+Spannweite des Wochentagsprofils Diesel: 1.44 ct/l
+</pre>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -8762,7 +8744,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">breit</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">sauber</span><span class="o">.</span><span class="n">pivot</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="s2">"ts_utc"</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="s2">"id"</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">_ct"</span><span class="p">)</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">raster</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">KRAFTSTOFFE</span><span class="p">}</span>
@@ -8813,7 +8795,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[22]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8872,10 +8854,11 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Erkenntnis:</strong> Der Preis vor 24 Stunden hängt am engsten mit dem heutigen Preis zusammen (E10: r = 0,988, Diesel: r = 0,989), enger als der Preis vor 48 oder 168 Stunden. Wegen R² = r² würde er allein schon rund 98 % der Streuung erklären. Ein Teil davon kommt aber nur vom gemeinsamen Preisniveau, das sich über die zwei Jahre stark ändert (1.4). E10 und Diesel derselben Tankstelle korrelieren ebenfalls sehr hoch (r = 0,975).</p>
+<p><strong>Erkenntnis:</strong> Der Preis vor 24 Stunden hängt am engsten mit dem heutigen Preis zusammen (E10: r = 0,988, Diesel: r = 0,989), enger als der Preis vor 48 oder 168 Stunden. Wegen R² = r² würde er allein schon rund 98 % der Streuung erklären. Ein großer Teil davon kommt aber nur vom gemeinsamen Preisniveau: Heute und vor 24 Stunden liegt der Preis fast immer auf demselben Niveau, bei E10 etwa um 166 ct bis Februar 2026 und um 206 ct ab März 2026 (1.4). Diesen großen Teil der Streuung erklärt der Vorwert deshalb fast automatisch. Lässt man das Preisniveau außen vor und betrachtet nur die kleinen Änderungen innerhalb weniger Tage, erklärt der Preis vor 24 Stunden deutlich weniger als 98 %.
+E10 und Diesel derselben Tankstelle korrelieren ebenfalls sehr hoch (r = 0,975).</p>
 <h3 id="1.8-Was-lernen-wir-daraus?">1.8 Was lernen wir daraus?<a class="anchor-link" href="#1.8-Was-lernen-wir-daraus?">¶</a></h3><ul>
 <li>Zeilen gibt es fast nur während der Öffnungszeiten, fehlende Preise nur am Tagesanfang; Verzögerungen bilden wir deshalb auf einem Stundenraster.</li>
-<li>17 E10- und 16 Diesel-Zeitreihen gehen den Markt nicht mit, meist mit einem einzigen Preis im ganzen Trainingsteil; sie fehlen in Berliner Mittelwerten.</li>
+<li>17 E10- und 16 Diesel-Zeitreihen gehen den Markt nicht mit, meist mit einem einzigen Preis im ganzen Trainingsteil; sie werden in der Analyse nicht berücksichtigt.</li>
 <li>Das Preisniveau springt im März 2026, und seit dem 1. April 2026 gibt es nur noch eine Erhöhung um 12 Uhr.</li>
 <li>Die Marke verschiebt das Preisniveau um wenige Cent, der Wochentag kaum.</li>
 <li>Der Preis vor 24 Stunden ist unter den erlaubten Werten der beste einzelne Hinweis auf den Preis.</li>
@@ -8890,7 +8873,7 @@ Zeilen ohne Preis: 1.68%; E10 und Diesel fehlen immer gemeinsam: True
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">TESTDATEI</span> <span class="o">=</span> <span class="n">DATEI</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"_train"</span><span class="p">,</span> <span class="s2">"_test"</span><span class="p">)</span>
@@ -9013,7 +8996,7 @@ Spalten mit fehlenden Werten im Test: ['house_number', 'e10_median', 'diesel_med
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[23]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9175,7 +9158,7 @@ Spalten mit fehlenden Werten im Test: ['house_number', 'e10_median', 'diesel_med
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">ZENTRUM</span> <span class="o">=</span> <span class="p">(</span><span class="mf">52.5200</span><span class="p">,</span> <span class="mf">13.4050</span><span class="p">)</span>  <span class="c1"># Zentrum von Berlin (Nähe Alexanderplatz): Breitengrad, Längengrad</span>
@@ -9256,20 +9239,8 @@ Spalten mit fehlenden Werten im Test: ['house_number', 'e10_median', 'diesel_med
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>E10: 2,392,592 Zeilen, 15 Spalten
 Diesel: 2,392,592 Zeilen, 15 Spalten
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>E10: preis_lag24 = Rohpreis bei t - 24 h: True, ziel = Rohpreis bei t: True
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Diesel: preis_lag24 = Rohpreis bei t - 24 h: True, ziel = Rohpreis bei t: True
+E10: preis_lag24 = Rohpreis bei t - 24 h: True, ziel = Rohpreis bei t: True
+Diesel: preis_lag24 = Rohpreis bei t - 24 h: True, ziel = Rohpreis bei t: True
 </pre>
 </div>
 </div>
@@ -9280,7 +9251,7 @@ Diesel: 2,392,592 Zeilen, 15 Spalten
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Korrelation der numerischen Merkmale mit dem Ziel (Stichprobe ohne auffällige Tankstellen)</span>
@@ -9318,27 +9289,15 @@ Diesel: 2,392,592 Zeilen, 15 Spalten
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>E10: kleinste Korrelation zwischen zwei Preis-Merkmalen: 0.951
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Diesel: kleinste Korrelation zwischen zwei Preis-Merkmalen: 0.943
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Entfernung zum Zentrum: 1.1 bis 22.6 km, Median 9.0 km
+Diesel: kleinste Korrelation zwischen zwei Preis-Merkmalen: 0.943
+Entfernung zum Zentrum: 1.1 bis 22.6 km, Median 9.0 km
 E10: Korrelation Entfernung - mittlere Preisabweichung je Tankstelle: -0.157, innerhalb der Marken: 0.043
 Diesel: Korrelation Entfernung - mittlere Preisabweichung je Tankstelle: -0.114, innerhalb der Marken: 0.186
 </pre>
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[11]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[25]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9459,7 +9418,7 @@ Diesel: Korrelation Entfernung - mittlere Preisabweichung je Tankstelle: -0.114,
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">tageswerte</span> <span class="o">=</span> <span class="n">sauber</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"tag"</span><span class="p">],</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[[</span><span class="s2">"e10_ct"</span><span class="p">,</span> <span class="s2">"diesel_ct"</span><span class="p">]]</span><span class="o">.</span><span class="n">agg</span><span class="p">([</span><span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"min"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">])</span>
@@ -9483,7 +9442,7 @@ Diesel: Korrelation Entfernung - mittlere Preisabweichung je Tankstelle: -0.114,
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[26]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
