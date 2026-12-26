@@ -11,14 +11,15 @@ Teil 1 (Zwischenabgabe) im Notebook `Vorhersage-von-Kraftstoffpreisen-in-Berlin.
 
 ## Daten
 
-Die Daten liegen nicht im Repository. Trainings- und Testdatei aus dem Kurs unter folgenden Pfaden ablegen:
+Die Daten liegen nicht im Repository. Trainingsdatei, revidierte Testdatei (Stand 17.12.2026) und die Liste der zu ignorierenden Tankstellen aus dem Kurs unter folgenden Pfaden ablegen:
 
 ```
 data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_train.csv
-data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_test.csv
+data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_test_revised.csv
+data/tankerkönig-constant-prices.xlsx
 ```
 
-Aufteilung nach Vorgabe der Lehrenden: Getestet wird in den Zeiträumen 12.01.–22.02.2026 und 28.09.–08.11.2026 (lokale Kalendertage), sowohl in der Trainings- als auch in der Testdatei. Trainiert und validiert wird nur mit den übrigen Zeiträumen der Trainingsdatei; von der Testdatei werden nur die Zeilen in den Testzeiträumen verwendet. Das Notebook trennt die Daten direkt nach dem Laden.
+Aufteilung nach Vorgabe der Lehrenden: Getestet wird in den Zeiträumen 12.01.–22.02.2026 und 28.09.–08.11.2026 (lokale Kalendertage), sowohl in der Trainings- als auch in der Testdatei. Trainiert und validiert wird nur mit den übrigen Zeiträumen der Trainingsdatei; von der Testdatei werden nur die Zeilen in den Testzeiträumen verwendet. Das Notebook trennt die Daten direkt nach dem Laden. Die 18 Tankstellen der Trainingsdatei, die auf der Ignorierliste stehen, werden am Ende von Abschnitt 1.3 entfernt.
 
 ## Ausführen
 
