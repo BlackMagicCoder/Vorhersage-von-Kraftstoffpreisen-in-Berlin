@@ -7,19 +7,26 @@ Teil 1 (Zwischenabgabe) im Notebook `Vorhersage-von-Kraftstoffpreisen-in-Berlin.
 1. Deskriptive Analyse der Trainingsteile
 2. Merkmale (inkl. leckagefreier Merkmalskonstruktion)
 3. Gütemaße (MSE/RMSE, monetäres Maß)
-4. Benchmark (nur Beschreibung, Umsetzung in Teil 2)
+4. Benchmark (Beschreibung)
+
+Teil 2 (in Arbeit) im selben Notebook:
+
+5. Änderungen gegenüber der Zwischenabgabe
+6. Externe Merkmale (Rohöl, Großhandelspreise, Marge, Feiertage, Ferien; Werte stehen direkt im Notebook)
+7. Kreuzvalidierung mit 8 Tagen Lücke und Gütemaße
+8. Benchmark und Obergrenze der Ersparnis
+9. Random Forest (bisher nur das Vorgehen)
 
 ## Daten
 
-Die Daten liegen nicht im Repository. Trainingsdatei, revidierte Testdatei (Stand 17.12.2026) und die Liste der zu ignorierenden Tankstellen aus dem Kurs unter folgenden Pfaden ablegen:
+Die Daten liegen nicht im Repository. Trainingsdatei und revidierte Testdatei (Stand 17.12.2026) aus dem Kurs unter folgenden Pfaden ablegen:
 
 ```
 data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_train.csv
 data/berlin_gasstation_prices_2024-11-11_to_2026-11-08_test_revised.csv
-data/tankerkönig-constant-prices.xlsx
 ```
 
-Aufteilung nach Vorgabe der Lehrenden: Getestet wird in den Zeiträumen 12.01.–22.02.2026 und 28.09.–08.11.2026 (lokale Kalendertage), sowohl in der Trainings- als auch in der Testdatei. Trainiert und validiert wird nur mit den übrigen Zeiträumen der Trainingsdatei; von der Testdatei werden nur die Zeilen in den Testzeiträumen verwendet. Das Notebook trennt die Daten direkt nach dem Laden. Die 18 Tankstellen der Trainingsdatei, die auf der Ignorierliste stehen, werden am Ende von Abschnitt 1.3 entfernt.
+Aufteilung nach Vorgabe der Lehrenden: Getestet wird in den Zeiträumen 12.01.–22.02.2026 und 28.09.–08.11.2026 (lokale Kalendertage), sowohl in der Trainings- als auch in der Testdatei. Trainiert und validiert wird nur mit den übrigen Zeiträumen der Trainingsdatei; von der Testdatei werden nur die Zeilen in den Testzeiträumen verwendet. Die ersten 8 Tage jedes Testzeitraums werden nicht bewertet. Das Notebook trennt die Daten direkt nach dem Laden. Die 18 Tankstellen der Trainingsdatei, die auf der Ignorierliste stehen, werden am Ende von Abschnitt 1.3 entfernt.
 
 ## Ausführen
 
