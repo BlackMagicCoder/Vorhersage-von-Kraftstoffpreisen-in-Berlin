@@ -15,7 +15,7 @@ Teil 2 (in Arbeit) im selben Notebook:
 6. Externe Merkmale (Rohöl, Großhandelspreise, Marge, Feiertage, Ferien; Werte stehen direkt im Notebook)
 7. Kreuzvalidierung mit 8 Tagen Lücke und Gütemaße
 8. Benchmark und Obergrenze der Ersparnis
-9. Random Forest (bisher nur das Vorgehen)
+9. Random Forest (Merkmale, Hyperparameter, Ergebnis, Merkmalswichtigkeit, endgültiges Modell)
 
 ## Daten
 
@@ -36,6 +36,6 @@ python -m venv .venv
 .venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1800 Vorhersage-von-Kraftstoffpreisen-in-Berlin.ipynb
 ```
 
-(Pfade für Windows; unter Linux/macOS `.venv/bin/python` verwenden.) Alternativ das Notebook in Jupyter oder PyCharm öffnen und alle Zellen von oben nach unten ausführen. Der Durchlauf dauert einige Minuten und benötigt einige GB Arbeitsspeicher.
+(Pfade für Windows; unter Linux/macOS `.venv/bin/python` verwenden.) Alternativ das Notebook in Jupyter oder PyCharm öffnen und alle Zellen von oben nach unten ausführen. Der Durchlauf dauert einige Minuten und benötigt einige GB Arbeitsspeicher. Die Kreuzvalidierungen des Random Forest (Abschnitt 9) rechnen dagegen mehrere Stunden. Ihre Ergebnisse liegen deshalb im Ordner `ergebnisse/`, und das Notebook rechnet nur, was dort fehlt. Wer alles neu rechnen will, löscht den Ordner und setzt beim Befehl oben `timeout=-1`.
 
 Optional kann aus dem Notebook mit `nbconvert --to html` eine HTML-Ansicht mit den gespeicherten Ergebnissen erzeugt werden. Das ist nur ein Export zum Lesen/Teilen und führt das Notebook nicht aus.
